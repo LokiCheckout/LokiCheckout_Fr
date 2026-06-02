@@ -1,0 +1,23 @@
+{
+    "name": "loki-checkout/magento2-fr",
+    "version": "1.0.0",
+    "description": "French settings",
+    "keywords": [
+        "loki-checkout",
+        "loki-checkout-plan-trial",
+        "loki-checkout-category-language"
+    ],
+    "type": "magento2-module",
+    "license": "OSL-3.0",
+    "require": {
+        "magento/framework": "^103.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "LokiCheckout\\Fr\\": ""
+        }
+    }
+}
