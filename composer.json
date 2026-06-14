@@ -12,6 +12,9 @@
         "loki-checkout/magento2-core": "^2.4",
         "magento/framework": "^103.0"
     },
+    "require-dev": {
+        "yireo/magento2-integration-test-helper": "~0.0"
+    },
     "autoload": {
         "files": [
             "registration.php"
