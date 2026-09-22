@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:View/Layout:etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="loki-checkout.billing.address.street0">
+            <arguments>
+                <argument name="field_label" xsi:type="string" translate="true">Street Address</argument>
+            </arguments>
+        </referenceBlock>
+
+        <referenceBlock name="loki-checkout.billing.address.street1">
+            <arguments>
+                <argument name="field_label" xsi:type="string" translate="true">Apartment/building</argument>            </arguments>
+        </referenceBlock>
+
+        <referenceBlock name="loki-checkout.billing.address.postcode">
+            <arguments>
+                <argument name="field_label" xsi:type="string" translate="true">Postal code</argument>
+                <argument name="placeholder" xsi:type="string">12345</argument>
+                <argument name="field_attributes" xsi:type="array">
+                    <item name="x-mask" xsi:type="string">99999</item>
+                </argument>
+            </arguments>
+        </referenceBlock>
+
+        <referenceBlock name="loki-checkout.billing.address.region">
+            <arguments>
+                <argument name="field_label" xsi:type="string" translate="true">Province</argument>
+            </arguments>
+        </referenceBlock>
+
+        <referenceBlock name="loki-checkout.billing.address.city">
+            <arguments>
+                <argument name="filters" xsi:type="array">
+                    <item name="uppercase" xsi:type="string">uppercase</item>
+                </argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>
