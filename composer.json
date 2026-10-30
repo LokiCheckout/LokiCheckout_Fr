@@ -23,8 +23,5 @@
         "psr-4": {
             "LokiCheckout\\Fr\\": ""
         }
-    },
-    "extra": {
-        "label": "France Settings"
     }
 }
