@@ -3,6 +3,8 @@
     <grid_layouts>
         <grid_layout name="default_grid">
             <grid name="france" countryId="FR" parent="default">
+                <block alias="street1" sortOrder="45" mdColSpan="3" />
+                <block alias="street0" sortOrder="50" mdColSpan="9" />
                 <block alias="country_id" mdColSpan="12" />
             </grid>
         </grid_layout>

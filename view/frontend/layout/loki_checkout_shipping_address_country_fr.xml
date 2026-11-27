@@ -3,11 +3,17 @@
     <body>
         <referenceBlock name="loki-checkout.shipping.address.street0">
             <arguments>
-                <argument name="field_label" xsi:type="string" translate="true">Street Address</argument>
+                <argument name="field_label" xsi:type="string" translate="true">Street</argument>
             </arguments>
         </referenceBlock>
 
         <referenceBlock name="loki-checkout.shipping.address.street1">
+            <arguments>
+                <argument name="field_label" xsi:type="string" translate="true">House number</argument>
+            </arguments>
+        </referenceBlock>
+
+        <referenceBlock name="loki-checkout.shipping.address.street2">
             <arguments>
                 <argument name="field_label" xsi:type="string" translate="true">Apartment/building</argument>
             </arguments>
