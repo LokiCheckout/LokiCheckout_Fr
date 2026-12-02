@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 02 December 2026
+### Changed
+- French billing and shipping address forms now show the house number before the street name. The apartment/building field uses the third address line.
+
 ## [1.0.1] - 30 October 2026
 ### Fixed
 - Migrate to new address-specific and country-specific handles
