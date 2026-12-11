@@ -14,6 +14,8 @@
         "php": ">=8.2 <8.6"
     },
     "require-dev": {
+        "loki/magento2-components": "^2.10",
+        "magento/module-directory": "^100.4",
         "phpunit/phpunit": "^10.0",
         "yireo/magento2-integration-test-helper": "~0.0"
     },
