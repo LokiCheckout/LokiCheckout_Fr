@@ -54,7 +54,7 @@
     "config": [],
     "tests": {
         "unit": 0,
-        "integration": 2,
+        "integration": 3,
         "functional": 0
     },
     "phpcs_severity": "1",
